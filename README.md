@@ -1,6 +1,7 @@
 # Pheed
 
 [Human-readable HOWTO](HOWTO.md)
+Everything after this was LLM-generated.
 
 Pheed is a local personal reading feed. It is deliberately not an autonomous recommender system.
 
