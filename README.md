@@ -1,5 +1,7 @@
 # Pheed
 
+[Human-readable HOWTO](HOWTO.md)
+
 Pheed is a local personal reading feed. It is deliberately not an autonomous recommender system.
 
 The intelligence lives in an external coding agent such as Codex, Claude Code, or Cursor. Pheed provides durable state and a pleasant human interface around that.
