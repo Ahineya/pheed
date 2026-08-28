@@ -1,0 +1,17 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+
+# Local Pheed data
+pheed.sqlite*
+
+# Environment and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Local tooling
+.DS_Store
+.idea/

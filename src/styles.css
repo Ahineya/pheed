@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0a;
+}
+
+button,
+textarea {
+  border-radius: 0;
+}
+
+.bg-neutral-925 {
+  background: #111;
+}
+
+.feed-card {
+  max-height: 80rem;
+  overflow: hidden;
+  transition: opacity 180ms ease, transform 180ms ease, max-height 180ms ease,
+    padding 180ms ease, border-width 180ms ease;
+}
+
+.feed-card.removing {
+  max-height: 0;
+  border-width: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  opacity: 0;
+  transform: translateY(-0.25rem);
+}
+
+.feedback-toggle {
+  display: inline-flex;
+  width: fit-content;
+  cursor: pointer;
+  border-bottom: 1px dotted #525252;
+  color: #737373;
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  list-style: none;
+  transition: border-color 140ms ease, color 140ms ease;
+}
+
+.feedback-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.feedback-toggle:hover,
+.feedback-toggle:focus-visible,
+.feedback-panel[open] > .feedback-toggle {
+  border-color: #a3a3a3;
+  color: #d4d4d4;
+  outline: none;
+}
+
+.btn {
+  min-height: 2rem;
+  border: 1px solid #3f3f46;
+  background: #e5e5e5;
+  color: #0a0a0a;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.8125rem;
+  line-height: 1rem;
+  transition: opacity 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: #fafafa;
+}
+
+.btn.subtle {
+  background: transparent;
+  color: #a3a3a3;
+}
+
+.btn.subtle:hover:not(:disabled) {
+  border-color: #737373;
+  background: #171717;
+  color: #e5e5e5;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feed-card,
+  .btn {
+    transition-duration: 1ms;
+  }
+}
